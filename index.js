@@ -25,7 +25,7 @@ const ALTERNATE_NUMBERS_SHEET_CSV_URL = `https://docs.google.com/spreadsheets/d/
 
 // Default config (fallback if sheet doesn't load)
 let config = {
-  API_TOKEN: process.env.GROWTHX_API_KEY || 'Hubxev<pNl3sUu79', // Use env var or fallback
+  API_TOKEN: process.env.GROWTHX_API_KEY,
   MIN_AMOUNT: 100,
   MAX_AMOUNT: 300,
   DAYS_BACK: 14,
